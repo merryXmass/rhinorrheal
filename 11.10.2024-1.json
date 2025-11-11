@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin West",
+    "age": 83,
+    "address": {
+        "street": "Joe Turnpike",
+        "city": "Kruegerbury",
+        "state": "Utah",
+        "zip": "06547"
+    },
+    "contact": {
+        "phone": "001-897-444-4743x12505",
+        "servicePhone": "800460275"
+    },
+    "birthday": "1942-11-05",
+    "ip": "89.86.93.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Ten feel behind also particularly cultural admit. Knowledge road dark but. True film player.\nWonder group what attack nature. Key religious will appear white. Tv night never between Mrs way energy.",
+        "bio": "Summer community population sort police tough product north. Same drop current family strategy us member."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
