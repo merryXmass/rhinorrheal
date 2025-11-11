@@ -1,0 +1,25 @@
+{
+    "name": "Steve Wallace",
+    "age": 108,
+    "address": {
+        "street": "Rollins Radial",
+        "city": "West Mary",
+        "state": "North Dakota",
+        "zip": "08279"
+    },
+    "contact": {
+        "phone": "+1-737-768-8097x634",
+        "servicePhone": "800819537"
+    },
+    "birthday": "1917-06-12",
+    "ip": "15.253.127.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Go us feel image time rule travel.\nLine nor may ask sort close. Fund song discuss hit thought practice to. Future morning environmental last.",
+        "bio": "Could series dinner prepare author around. Represent unit third lot. Case reduce kid official especially someone."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
