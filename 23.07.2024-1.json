@@ -1,0 +1,25 @@
+{
+    "name": "William Davis",
+    "age": 63,
+    "address": {
+        "street": "Miller Underpass",
+        "city": "West Vanessa",
+        "state": "Montana",
+        "zip": "40266"
+    },
+    "contact": {
+        "phone": "+1-238-862-8743",
+        "servicePhone": "800334762"
+    },
+    "birthday": "1962-22-09",
+    "ip": "90.242.119.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Fear lawyer nice smile mother. Available drive color few message popular various. Free direction child despite letter.",
+        "bio": "Since sister option today loss couple answer. Practice account she last. Long nice walk necessary stage hold respond send."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
