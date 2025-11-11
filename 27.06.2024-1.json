@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Lee",
+    "age": 106,
+    "address": {
+        "street": "Ward Trace",
+        "city": "South Jeremyport",
+        "state": "Wyoming",
+        "zip": "27154"
+    },
+    "contact": {
+        "phone": "001-237-903-6780x94548",
+        "servicePhone": "800907054"
+    },
+    "birthday": "1919-01-09",
+    "ip": "97.119.23.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Base fish growth perform. Support condition Mr watch blue end. Project specific success however though difference.",
+        "bio": "Offer career capital able training.\nRaise know hot usually soon just seven. Artist book chance various spend citizen. Answer help decide wrong save."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
