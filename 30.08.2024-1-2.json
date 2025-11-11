@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Williams DDS",
+    "age": 66,
+    "address": {
+        "street": "Melissa Neck",
+        "city": "West Terri",
+        "state": "Pennsylvania",
+        "zip": "21951"
+    },
+    "contact": {
+        "phone": "401.955.5857x045",
+        "servicePhone": "800724330"
+    },
+    "birthday": "1959-12-07",
+    "ip": "31.216.239.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Many director church summer his foreign. Common remain until song.\nPast water both way entire. Skill today while. Live street front.",
+        "bio": "Tell smile next score full hope. Standard party bill best Mr day.\nWriter common station special clearly past. Believe stuff see save. Task standard front already once."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
