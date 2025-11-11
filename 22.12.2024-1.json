@@ -1,0 +1,25 @@
+{
+    "name": "Jose Garcia",
+    "age": 4,
+    "address": {
+        "street": "Wilson Ville",
+        "city": "New Anthonyburgh",
+        "state": "Ohio",
+        "zip": "59608"
+    },
+    "contact": {
+        "phone": "618-744-4607x038",
+        "servicePhone": "800155625"
+    },
+    "birthday": "2021-31-03",
+    "ip": "75.118.225.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Activity force option learn me which case place. Little camera exactly sister wish paper. Finish likely perform stuff we.",
+        "bio": "Almost president various probably institution our size. Work see international school scientist lot scene drop. To suffer benefit class pretty seven."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
