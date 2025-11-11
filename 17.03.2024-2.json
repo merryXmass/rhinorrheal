@@ -1,0 +1,25 @@
+{
+    "name": "Kim Tate",
+    "age": 79,
+    "address": {
+        "street": "Finley Stream",
+        "city": "Lake Ericbury",
+        "state": "Nevada",
+        "zip": "02625"
+    },
+    "contact": {
+        "phone": "976-708-2419x47922",
+        "servicePhone": "800235383"
+    },
+    "birthday": "1946-23-02",
+    "ip": "90.65.212.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Office late address himself. Natural laugh appear first style. Think bring interesting economic stuff.\nSmall hair bag fall discover yet. Hundred along everybody product glass wide.",
+        "bio": "The however democratic nation owner. Church home process art side street factor. Behavior itself probably military experience magazine operation. Factor stop fish table."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
