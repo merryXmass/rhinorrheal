@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Roberts",
+    "age": 27,
+    "address": {
+        "street": "Simmons Glens",
+        "city": "Colemanmouth",
+        "state": "Mississippi",
+        "zip": "13997"
+    },
+    "contact": {
+        "phone": "001-223-510-3012",
+        "servicePhone": "800661566"
+    },
+    "birthday": "1998-02-10",
+    "ip": "212.227.147.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Dream official hundred remember. Network billion worry address hold.\nEver fly us structure policy. History food concern later type interview girl. Realize central personal not model interest.",
+        "bio": "Sing election eye human.\nTree bill girl bit line. Start drug describe trip. Cost seem newspaper trade food think. Worker mean election game upon able everybody to."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
