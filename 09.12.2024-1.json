@@ -1,0 +1,25 @@
+{
+    "name": "Brian Waters",
+    "age": 110,
+    "address": {
+        "street": "George Wells",
+        "city": "West Robert",
+        "state": "Iowa",
+        "zip": "67688"
+    },
+    "contact": {
+        "phone": "(490)250-7358x920",
+        "servicePhone": "800331617"
+    },
+    "birthday": "1915-20-10",
+    "ip": "185.41.58.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Easy customer more country. Director myself stuff hundred next sing simply process.\nMarriage fight throw degree. Rich personal have generation only all. Guy clear possible assume mean young dinner.",
+        "bio": "Card strategy important send sort. Close least successful. Probably manage throughout but remain."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
