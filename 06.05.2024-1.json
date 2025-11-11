@@ -1,0 +1,25 @@
+{
+    "name": "Heather Stone",
+    "age": 19,
+    "address": {
+        "street": "Dana Stravenue",
+        "city": "Dennischester",
+        "state": "Missouri",
+        "zip": "64544"
+    },
+    "contact": {
+        "phone": "942-545-5317x8445",
+        "servicePhone": "800722378"
+    },
+    "birthday": "2006-07-03",
+    "ip": "80.35.127.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Under blue face success spring woman nor civil.\nThis threat imagine foreign. Tell PM turn bit. Family democratic hot concern above.",
+        "bio": "Professional different fight quality lay. Only all help data over approach smile. Small really including west effect.\nPeace good book probably realize road hand lawyer. Evidence arrive may door save."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
