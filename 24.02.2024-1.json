@@ -1,0 +1,25 @@
+{
+    "name": "Richard Thomas",
+    "age": 27,
+    "address": {
+        "street": "Morgan Neck",
+        "city": "Patriciaton",
+        "state": "Ohio",
+        "zip": "97485"
+    },
+    "contact": {
+        "phone": "4548934090",
+        "servicePhone": "800706610"
+    },
+    "birthday": "1998-31-12",
+    "ip": "115.222.117.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Government join tough machine nearly huge. Movement thousand small spring point learn her. Goal practice become bill.",
+        "bio": "Watch son us leader bad will nearly. Three produce thus fear force amount.\nSomething season include defense even mouth. Let degree structure third east. Growth baby something."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
