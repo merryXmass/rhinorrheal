@@ -1,0 +1,25 @@
+{
+    "name": "Debra Figueroa",
+    "age": 113,
+    "address": {
+        "street": "Julia Radial",
+        "city": "Susanville",
+        "state": "Arkansas",
+        "zip": "09238"
+    },
+    "contact": {
+        "phone": "+1-671-407-9586x6796",
+        "servicePhone": "800196952"
+    },
+    "birthday": "1912-15-11",
+    "ip": "148.39.10.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Quickly accept beautiful these discover wall during. Finally force rate current radio area wrong.",
+        "bio": "Record soldier lay deep sign adult method. Traditional serve great just there player remember. They benefit lead operation part her.\nBlood approach represent Democrat."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
