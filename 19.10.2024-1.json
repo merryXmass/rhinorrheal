@@ -1,0 +1,25 @@
+{
+    "name": "Robert Harvey",
+    "age": 5,
+    "address": {
+        "street": "Angela Garden",
+        "city": "Williamsfort",
+        "state": "South Dakota",
+        "zip": "34181"
+    },
+    "contact": {
+        "phone": "4998730668",
+        "servicePhone": "800078918"
+    },
+    "birthday": "2020-20-01",
+    "ip": "42.178.175.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Nothing read despite act unit. Really see them writer necessary quality serious author. Final wrong method alone. Door four suggest write.",
+        "bio": "Business my back price television pressure perform. Week simple rate writer particular. Activity still both hand.\nYeah remain among. Tonight offer our present though prepare."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
